@@ -13,6 +13,16 @@ Lisans tezi projesi. İHA görüntülerinde nesne tespiti yapılır, sis ve dü�
 - **Anomali:** Kare başına ortalama güvenin ani düşüşünü işaretleyen basit kural
 - **Arayüz:** Tek sayfalık Streamlit uygulaması
 
+> **Not:** Kök dizindeki `args.yaml`, `best.pt`, `confusion_matrix*.png`, `labels.jpg`, `results.csv` ve `results.png` dosyaları Kaggle'daki eski `yolo11n` ön denemesine aittir. Asıl tez modeli olan **Model A (`yolo11s`)** baseline sonuçları `results/model_A_s/baseline_summary.csv` dosyasındadır; ağırlıklar Google Drive'dadır.
+
+| Split | mAP50 | mAP50-95 | Precision | Recall |
+| :--- | :---: | :---: | :---: | :---: |
+| clean | 0.3809 | 0.2246 | 0.5016 | 0.3924 |
+| fog3 | 0.3193 | 0.1843 | 0.4527 | 0.3395 |
+| fog5 | 0.2582 | 0.1462 | 0.4054 | 0.2859 |
+| lowlight3 | 0.3594 | 0.2110 | 0.5095 | 0.3587 |
+| lowlight5 | 0.2904 | 0.1664 | 0.4610 | 0.3047 |
+
 ## Klasörler
 - `notebooks/`: Colab notebook'ları
 - `results/`: Metrik tabloları
