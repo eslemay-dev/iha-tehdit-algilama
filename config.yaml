@@ -1,0 +1,17 @@
+seeds:
+  val_base_seed: 0
+  train_base_seed: 1000
+jpeg_quality: 95
+degradations:
+  fog3:
+    intensity: 0.45
+    atmospheric_light: 0.85
+  fog5:
+    intensity: 0.75
+    atmospheric_light: 0.90
+  lowlight3:
+    gamma: 2.0
+    noise_sigma: 0.0
+  lowlight5:
+    gamma: 3.5
+    noise_sigma: 0.0
